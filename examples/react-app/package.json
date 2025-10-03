@@ -1,0 +1,10 @@
+{
+  "name": "react-example",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Example React app for testing underline analyzer",
+  "scripts": {
+    "analyze": "underline analyze src/"
+  }
+}
+

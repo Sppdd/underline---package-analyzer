@@ -1,0 +1,60 @@
+/* Modern CSS Grid with Subgrid */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.grid-item {
+  grid-template-columns: subgrid;
+  padding: 1rem;
+}
+
+/* Container Queries */
+.container {
+  container-type: inline-size;
+  container-name: main;
+}
+
+@container main (min-width: 700px) {
+  .grid-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Modern CSS Features */
+.modern-box {
+  aspect-ratio: 16/9;
+  background: oklch(0.5 0.2 180);
+}
+
+/* Modern viewport units */
+.fullscreen {
+  height: 100dvh;
+  width: 100dvw;
+}
+
+/* Modern selectors */
+.parent:has(.child) {
+  background: lightblue;
+}
+
+.button:is(:hover, :focus) {
+  transform: scale(1.05);
+}
+
+/* Cascade layers */
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer components {
+  .button {
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+  }
+}
+

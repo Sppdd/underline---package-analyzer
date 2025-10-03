@@ -1,0 +1,27 @@
+{
+  "name": "underline-package",
+  "version": "0.1.0",
+  "description": "Lightweight framework analyzer for detecting web feature usage and Baseline compatibility",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "keywords": [
+    "baseline",
+    "web-features",
+    "compatibility",
+    "react",
+    "analyzer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
+
